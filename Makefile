@@ -1,6 +1,6 @@
 .DEFAULT_GOAL := help
 
-repo := google/cloud-sdk
+repo := gcr.io/google.com/cloudsdktool/google-cloud-cli
 tags := latest slim
 
 define build_git_branch
