@@ -1,5 +1,32 @@
-# docker-google-cloud-sdk
+# docker-gcloud-sdk
 
-## Image updates
+Run the Google Cloud CLI in a container based on Google's official Cloud CLI images.
 
-The images are rebuilt every Sunday at 00:00 JST. Both variants use Google's official multi-architecture Cloud CLI images. The workflow publishes `latest` and `slim`, plus a version tag for each variant based on the installed Google Cloud SDK version. For example, SDK version `X.Y.Z` produces `X.Y.Z` for the default image and `X.Y.Z-slim` for the slim image.
+## Image
+
+The image is published to GitHub Container Registry for `linux/amd64` and `linux/arm64`.
+
+```sh
+docker pull ghcr.io/longkey1/gcloud-sdk:latest
+```
+
+## Usage
+
+```sh
+docker run --rm ghcr.io/longkey1/gcloud-sdk:latest gcloud version
+```
+
+To work with files in the current directory, mount it at `/work` and pass your host user and group IDs so files created by the container are accessible on the host.
+
+```sh
+docker run --rm -v "$PWD:/work" -w /work \
+  -e LOCAL_UID="$(id -u)" -e LOCAL_GID="$(id -g)" \
+  ghcr.io/longkey1/gcloud-sdk:latest gcloud config list
+```
+
+## Tags and updates
+
+- `latest` and `slim` follow their respective upstream variants.
+- `X.Y.Z` and `X.Y.Z-slim` identify the installed SDK version in each variant.
+
+Scheduled builds run every Sunday at 00:00 JST.
