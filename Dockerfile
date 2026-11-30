@@ -1,4 +1,4 @@
-FROM gcr.io/google.com/cloudsdktool/google-cloud-cli:latest
+FROM gcr.io/google.com/cloudsdktool/google-cloud-cli:slim
 
 # Fix frontend not set error
 ARG DEBIAN_FRONTEND=noninteractive
