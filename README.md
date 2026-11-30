@@ -31,4 +31,4 @@ docker run --rm -v "$PWD:/work" -w /work \
 - `latest` and `slim` follow their respective upstream variants.
 - `X.Y.Z` and `X.Y.Z-slim` identify the installed SDK version in each variant.
 
-Scheduled builds run every Sunday at 00:00 JST.
+Scheduled builds run about once a week.
