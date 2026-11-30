@@ -6,4 +6,4 @@ The images are rebuilt every Sunday at 00:00 JST. Both variants use Google's off
 
 ---
 
-auto updated: 2026-11-30T09:14:05+09:00
+auto updated: 2026-11-30T09:50:47+09:00
