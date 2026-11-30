@@ -32,3 +32,5 @@ docker run --rm -v "$PWD:/work" -w /work \
 - `X.Y.Z` and `X.Y.Z-slim` identify the installed SDK version in each variant.
 
 Scheduled builds run about once a week.
+
+See the [published tags](https://github.com/users/longkey1/packages/container/package/gcloud-sdk) for current versions and the [build history](https://github.com/longkey1/docker-gcloud-sdk/actions/workflows/build_branches.yml) for update results.
